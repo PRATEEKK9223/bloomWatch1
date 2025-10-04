@@ -9,7 +9,7 @@ from datetime import datetime, timedelta
 import os
 
 from .services.bloom_detector import BloomDetector
-from .services.data_processor import DataProcessor
+from .data_processor import DataProcessor
 
 app = FastAPI(
     title="BloomWatch API",

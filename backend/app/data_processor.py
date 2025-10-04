@@ -47,8 +47,8 @@ class DataProcessor:
         # Main seasonal pattern
         seasonal = base_ndvi + amplitude * np.sin(2 * np.pi * (day_of_year - phase_shift) / 365)
         
-        # Add a spring bloom effect
-        if 75 <= day_of_year <= 135:  March to May
+        # Add a spring bloom effect (approx. day-of-year 75-135 -> Mar to May)
+        if 75 <= day_of_year <= 135:
             bloom_effect = 0.2 * np.exp(-((day_of_year - 105) / 20) ** 2)
             seasonal += bloom_effect
         
